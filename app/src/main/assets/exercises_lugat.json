@@ -1,0 +1,10 @@
+{
+  "category": "lugat",
+  "title": "Lug'at",
+  "exercises": [
+    { "id": 1, "type": "translate", "question": "Tarjima qiling: كِتَاب", "answer": "kitob" },
+    { "id": 2, "type": "translate", "question": "Tarjima qiling: مَدْرَسَة", "answer": "maktab" },
+    { "id": 3, "type": "multiple_choice", "question": "\"Uy\" arabchada qanday?", "answer": "بَيْت", "options": ["بَيْت", "بَاب", "بَحْر", "بِنْت"] },
+    { "id": 4, "type": "write", "question": "\"Suv\" so'zining arabchasini yozing", "answer": "مَاء" }
+  ]
+}

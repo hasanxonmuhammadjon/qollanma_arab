@@ -1,0 +1,14 @@
+{
+  "lessons": [
+    { "id": 1,  "title": "Audio 1-dars",  "durationMin": 3,  "file": "audio/lesson_1.mp3" },
+    { "id": 2,  "title": "Audio 2-dars",  "durationMin": 4,  "file": "audio/lesson_2.mp3" },
+    { "id": 3,  "title": "Audio 3-dars",  "durationMin": 5,  "file": "audio/lesson_3.mp3" },
+    { "id": 4,  "title": "Audio 4-dars",  "durationMin": 6,  "file": "audio/lesson_4.mp3" },
+    { "id": 5,  "title": "Audio 5-dars",  "durationMin": 7,  "file": "audio/lesson_5.mp3" },
+    { "id": 6,  "title": "Audio 6-dars",  "durationMin": 8,  "file": "audio/lesson_6.mp3" },
+    { "id": 7,  "title": "Audio 7-dars",  "durationMin": 9,  "file": "audio/lesson_7.mp3" },
+    { "id": 8,  "title": "Audio 8-dars",  "durationMin": 10, "file": "audio/lesson_8.mp3" },
+    { "id": 9,  "title": "Audio 9-dars",  "durationMin": 11, "file": "audio/lesson_9.mp3" },
+    { "id": 10, "title": "Audio 10-dars", "durationMin": 12, "file": "audio/lesson_10.mp3" }
+  ]
+}

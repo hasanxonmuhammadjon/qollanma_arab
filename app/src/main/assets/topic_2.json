@@ -1,0 +1,25 @@
+{
+  "id": 2,
+  "title": "Dars xonasi",
+  "arabic": "غُرْفَةُ الدَّرْسِ",
+  "description": "Sinf, doska, qalam va o'quv jihozlari",
+  "theory": "Mavzu o'quv jarayoni va dars xonasidagi jihozlar bilan bog'liq lug'atni qamrab oladi.",
+  "vocab": [
+    { "uz": "Sinf",        "ar": "صَفّ" },
+    { "uz": "Doska",       "ar": "سَبُّورَة" },
+    { "uz": "Qalam",       "ar": "قَلَم" },
+    { "uz": "Kitob",       "ar": "كِتَاب" },
+    { "uz": "Daftar",      "ar": "دَفْتَر" },
+    { "uz": "Talaba",      "ar": "طَالِب" },
+    { "uz": "O'qituvchi",  "ar": "مُدَرِّس" },
+    { "uz": "Deraza",      "ar": "نَافِذَة" },
+    { "uz": "Eshik",       "ar": "بَاب" },
+    { "uz": "Stul",        "ar": "كُرْسِي" },
+    { "uz": "Stol",        "ar": "مَكْتَب" },
+    { "uz": "Sumka",       "ar": "حَقِيبَة" },
+    { "uz": "Bo'r",        "ar": "طَبَاشِير" },
+    { "uz": "O'chirg'ich", "ar": "مِمْحَاة" },
+    { "uz": "Lug'at",      "ar": "قَامُوس" },
+    { "uz": "Dars",        "ar": "دَرْس" }
+  ]
+}

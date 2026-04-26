@@ -1,0 +1,25 @@
+{
+  "id": 11,
+  "title": "Kasalxona",
+  "arabic": "المُسْتَشْفَى",
+  "description": "Kasalxona va tibbiyotga oid asosiy so'zlar",
+  "theory": "Mavzu kasalxona, shifokor va kasalliklarga oid so'zlarni qamrab oladi.",
+  "vocab": [
+    { "uz": "Kasalxona",   "ar": "مُسْتَشْفَى" },
+    { "uz": "Shifokor",    "ar": "طَبِيب" },
+    { "uz": "Hamshira",    "ar": "مُمَرِّضَة" },
+    { "uz": "Bemor",       "ar": "مَرِيض" },
+    { "uz": "Kasallik",    "ar": "مَرَض" },
+    { "uz": "Davolanish",  "ar": "عِلَاج" },
+    { "uz": "Operatsiya",  "ar": "عَمَلِيَّة جِرَاحِيَّة" },
+    { "uz": "Tez yordam",  "ar": "إِسْعَاف" },
+    { "uz": "Qon",         "ar": "دَم" },
+    { "uz": "Qon bosimi",  "ar": "ضَغْطُ الدَّم" },
+    { "uz": "Yurak",       "ar": "قَلْب" },
+    { "uz": "Bosh",        "ar": "رَأْس" },
+    { "uz": "Qo'l",        "ar": "يَد" },
+    { "uz": "Oyoq",        "ar": "رِجْل" },
+    { "uz": "Ko'z",        "ar": "عَيْن" },
+    { "uz": "Tish",        "ar": "سِنّ" }
+  ]
+}

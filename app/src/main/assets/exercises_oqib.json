@@ -1,0 +1,9 @@
+{
+  "category": "oqib",
+  "title": "O'qib tushunish",
+  "exercises": [
+    { "id": 1, "type": "multiple_choice", "question": "هَذَا كِتَابٌ — bu qanday tarjima qilinadi?", "answer": "Bu kitob", "options": ["Bu kitob", "Bu qalam", "Bu sinf", "Bu daftar"] },
+    { "id": 2, "type": "fill_blank", "question": "أَنَا ___ (talaba)", "answer": "طَالِب" },
+    { "id": 3, "type": "translate", "question": "Tarjima qiling: المُدَرِّسُ فِي الصَّفّ", "answer": "O'qituvchi sinfda" }
+  ]
+}

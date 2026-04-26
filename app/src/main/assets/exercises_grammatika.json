@@ -1,0 +1,9 @@
+{
+  "category": "grammatika",
+  "title": "Grammatika",
+  "exercises": [
+    { "id": 1, "type": "multiple_choice", "question": "Quyidagilardan qaysi biri muannas (ayol jinsiga oid)?", "answer": "بِنْت", "options": ["وَلَد", "بِنْت", "كِتَاب", "بَاب"], "hint": "Muannas so'zlar odatda ة bilan tugaydi" },
+    { "id": 2, "type": "fill_blank", "question": "أَنْتَ ___ (sen yozyapsan, erkak)", "answer": "تَكْتُب" },
+    { "id": 3, "type": "multiple_choice", "question": "Birlikdagi هُوَ ko'plikda nima bo'ladi?", "answer": "هُمْ", "options": ["هُمْ", "هُنَّ", "أَنْتُمْ", "نَحْنُ"] }
+  ]
+}

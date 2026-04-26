@@ -1,0 +1,25 @@
+{
+  "id": 8,
+  "title": "Safar",
+  "arabic": "السَّفَر",
+  "description": "Sayohat, safar va dam olishga oid so'zlar",
+  "theory": "Mavzu safar, transport, aeroport va dam olishga oid asosiy iboralarni qamrab oladi.",
+  "vocab": [
+    { "uz": "Safar",       "ar": "سَفَر" },
+    { "uz": "Sayohat",     "ar": "سِيَاحَة" },
+    { "uz": "Aeroport",    "ar": "مَطَار" },
+    { "uz": "Samolyot",    "ar": "طَائِرَة" },
+    { "uz": "Poyezd",      "ar": "قِطَار" },
+    { "uz": "Avtobus",     "ar": "حَافِلَة" },
+    { "uz": "Mashina",     "ar": "سَيَّارَة" },
+    { "uz": "Taksi",       "ar": "تَاكْسِي" },
+    { "uz": "Viza",        "ar": "تَأْشِيرَة" },
+    { "uz": "Pasport",     "ar": "جَوَازُ سَفَر" },
+    { "uz": "Chipta",      "ar": "تَذْكَرَة" },
+    { "uz": "Mehmonxona",  "ar": "فُنْدُق" },
+    { "uz": "Ta'til",      "ar": "عُطْلَة" },
+    { "uz": "Dengiz",      "ar": "بَحْر" },
+    { "uz": "Tog'",        "ar": "جَبَل" },
+    { "uz": "Xarita",      "ar": "خَرِيطَة" }
+  ]
+}

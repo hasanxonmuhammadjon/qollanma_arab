@@ -1,0 +1,25 @@
+{
+  "id": 4,
+  "title": "Oila",
+  "arabic": "الأُسْرَة",
+  "description": "Oila a'zolari va qarindosh-urug'larga oid so'zlar",
+  "theory": "Mavzuda oila a'zolari va qarindosh-urug'lar nomlari berilgan.",
+  "vocab": [
+    { "uz": "Oila",      "ar": "أُسْرَة" },
+    { "uz": "Ota",       "ar": "أَب" },
+    { "uz": "Ona",       "ar": "أُمّ" },
+    { "uz": "O'g'il",    "ar": "اِبْن" },
+    { "uz": "Qiz",       "ar": "بِنْت" },
+    { "uz": "Aka/uka",   "ar": "أَخ" },
+    { "uz": "Opa/singil","ar": "أُخْت" },
+    { "uz": "Bobo",      "ar": "جَدّ" },
+    { "uz": "Buvi",      "ar": "جَدَّة" },
+    { "uz": "Amaki",     "ar": "عَمّ" },
+    { "uz": "Tog'a",     "ar": "خَال" },
+    { "uz": "Amma",      "ar": "عَمَّة" },
+    { "uz": "Xola",      "ar": "خَالَة" },
+    { "uz": "Er",        "ar": "زَوْج" },
+    { "uz": "Xotin",     "ar": "زَوْجَة" },
+    { "uz": "Mehmon",    "ar": "ضَيْف" }
+  ]
+}

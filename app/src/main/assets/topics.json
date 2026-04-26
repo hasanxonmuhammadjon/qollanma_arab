@@ -1,0 +1,15 @@
+{
+  "topics": [
+    { "id": 1,  "title": "Tanishuv",        "arabic": "التَّعَارُف",          "description": "Salomlashish va o'zaro tanishuvga oid so'zlar", "file": "topic_1.json" },
+    { "id": 2,  "title": "Dars xonasi",     "arabic": "غُرْفَةُ الدَّرْسِ",     "description": "Sinf, doska, qalam va o'quv jihozlari",        "file": "topic_2.json" },
+    { "id": 3,  "title": "Mening uyim",     "arabic": "بَيْتِي",              "description": "Uy, xonalar va jihozlar",                       "file": "topic_3.json" },
+    { "id": 4,  "title": "Oila",            "arabic": "الأُسْرَة",            "description": "Oila a'zolari va qarindosh-urug'larga oid so'zlar","file": "topic_4.json" },
+    { "id": 5,  "title": "Taomlar",         "arabic": "الأَطْعِمَة",          "description": "Ovqat, ichimliklar va restoran so'zlari",       "file": "topic_5.json" },
+    { "id": 6,  "title": "Hayvonlar",       "arabic": "الحَيَوَانَات",         "description": "Uy va yovvoyi hayvonlar",                       "file": "topic_6.json" },
+    { "id": 7,  "title": "Kundalik hayot",  "arabic": "الأَعْمَالُ اليَوْمِيَّة","description": "Kundalik ishlar va tartib",                     "file": "topic_7.json" },
+    { "id": 8,  "title": "Safar",           "arabic": "السَّفَر",             "description": "Sayohat, safar va dam olishga oid so'zlar",     "file": "topic_8.json" },
+    { "id": 9,  "title": "Shaxs va kiyim",  "arabic": "وَصْفُ الأَشْخَاصِ وَالمَلَابِس","description": "Shaxslarni tasvirlash va kiyimga oid so'zlar","file": "topic_9.json" },
+    { "id": 10, "title": "Dorixona",        "arabic": "فِي الصَّيْدَلِيَّة",     "description": "Ob-havo, fasllar va tabiatga oid asosiy so'zlar","file": "topic_10.json" },
+    { "id": 11, "title": "Kasalxona",       "arabic": "المُسْتَشْفَى",        "description": "Kasalxona va tibbiyotga oid asosiy so'zlar",    "file": "topic_11.json" }
+  ]
+}

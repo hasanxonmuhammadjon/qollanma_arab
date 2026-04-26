@@ -1,0 +1,25 @@
+{
+  "id": 6,
+  "title": "Hayvonlar",
+  "arabic": "الحَيَوَانَات",
+  "description": "Uy va yovvoyi hayvonlar",
+  "theory": "Mavzu uy va yovvoyi hayvonlar, qushlar va hasharotlar nomlarini o'z ichiga oladi.",
+  "vocab": [
+    { "uz": "Hayvon",   "ar": "حَيَوَان" },
+    { "uz": "Mushuk",   "ar": "قِطّ" },
+    { "uz": "It",       "ar": "كَلْب" },
+    { "uz": "Ot",       "ar": "حِصَان" },
+    { "uz": "Sigir",    "ar": "بَقَرَة" },
+    { "uz": "Qo'y",     "ar": "خَرُوف" },
+    { "uz": "Echki",    "ar": "مَاعِز" },
+    { "uz": "Tuya",     "ar": "جَمَل" },
+    { "uz": "Eshak",    "ar": "حِمَار" },
+    { "uz": "Quyon",    "ar": "أَرْنَب" },
+    { "uz": "Sher",     "ar": "أَسَد" },
+    { "uz": "Bo'ri",    "ar": "ذِئْب" },
+    { "uz": "Tulki",    "ar": "ثَعْلَب" },
+    { "uz": "Fil",      "ar": "فِيل" },
+    { "uz": "Qush",     "ar": "طَائِر" },
+    { "uz": "Baliq",    "ar": "سَمَكَة" }
+  ]
+}

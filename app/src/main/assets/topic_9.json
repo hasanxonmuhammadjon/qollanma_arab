@@ -1,0 +1,25 @@
+{
+  "id": 9,
+  "title": "Shaxs va kiyim",
+  "arabic": "وَصْفُ الأَشْخَاصِ وَالمَلَابِس",
+  "description": "Shaxslarni tasvirlash va kiyimga oid so'zlar",
+  "theory": "Mavzuda kishilarning tashqi ko'rinishi va kiyim-kechakka oid lug'at berilgan.",
+  "vocab": [
+    { "uz": "Shaxs",     "ar": "شَخْص" },
+    { "uz": "Baland bo'yli","ar": "طَوِيل" },
+    { "uz": "Past bo'yli","ar": "قَصِير" },
+    { "uz": "Yosh",      "ar": "شَابّ" },
+    { "uz": "Keksa",     "ar": "كَبِير السِّنّ" },
+    { "uz": "Chiroyli",  "ar": "جَمِيل" },
+    { "uz": "Aqlli",     "ar": "ذَكِيّ" },
+    { "uz": "Kiyim",     "ar": "مَلَابِس" },
+    { "uz": "Ko'ylak",   "ar": "قَمِيص" },
+    { "uz": "Shim",      "ar": "بَنْطَلُون" },
+    { "uz": "Yubka",     "ar": "تَنُّورَة" },
+    { "uz": "Tufli",     "ar": "حِذَاء" },
+    { "uz": "Qalpoq",    "ar": "قُبَّعَة" },
+    { "uz": "Ro'mol",    "ar": "حِجَاب" },
+    { "uz": "Palto",     "ar": "مِعْطَف" },
+    { "uz": "Rang",      "ar": "لَوْن" }
+  ]
+}

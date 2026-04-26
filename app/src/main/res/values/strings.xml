@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Qo\'llanma</string>
+    <string name="topics_title">Mavzular</string>
+    <string name="theory">Nazariya</string>
+    <string name="examples">Misollar</string>
+    <string name="audio_exercises">Audio mashqlar</string>
+    <string name="text_exercises">Yozma mashqlar</string>
+    <string name="check_answer">Tekshirish</string>
+    <string name="next">Keyingi</string>
+    <string name="previous">Oldingi</string>
+    <string name="play">Eshitish</string>
+    <string name="repeat">Takrorlash</string>
+    <string name="correct">To\'g\'ri!</string>
+    <string name="incorrect">Noto\'g\'ri</string>
+    <string name="your_answer">Javobingiz</string>
+</resources>

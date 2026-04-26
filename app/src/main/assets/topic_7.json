@@ -1,0 +1,25 @@
+{
+  "id": 7,
+  "title": "Kundalik hayot",
+  "arabic": "الأَعْمَالُ اليَوْمِيَّة",
+  "description": "Kundalik ishlar va tartib",
+  "theory": "Mavzu kundalik ishlar, tartib-intizom va vaqtga oid so'zlarni qamrab oladi.",
+  "vocab": [
+    { "uz": "Uyg'onmoq",      "ar": "اِسْتَيْقَظَ" },
+    { "uz": "Tahorat olmoq",  "ar": "تَوَضَّأَ" },
+    { "uz": "Namoz o'qimoq",  "ar": "صَلَّى" },
+    { "uz": "Nonushta qilmoq","ar": "تَنَاوَلَ الفَطُور" },
+    { "uz": "Maktabga bormoq","ar": "ذَهَبَ إِلَى المَدْرَسَة" },
+    { "uz": "Dars o'qimoq",   "ar": "دَرَسَ" },
+    { "uz": "Yozmoq",         "ar": "كَتَبَ" },
+    { "uz": "O'qimoq",        "ar": "قَرَأَ" },
+    { "uz": "Tinglamoq",      "ar": "اِسْتَمَعَ" },
+    { "uz": "So'zlashmoq",    "ar": "تَكَلَّمَ" },
+    { "uz": "Uyga qaytmoq",   "ar": "عَادَ إِلَى البَيْت" },
+    { "uz": "Ovqat yemoq",    "ar": "أَكَلَ" },
+    { "uz": "Suv ichmoq",     "ar": "شَرِبَ المَاء" },
+    { "uz": "Sport bilan shug'ullanmoq","ar": "مَارَسَ الرِّيَاضَة" },
+    { "uz": "Uxlamoq",        "ar": "نَامَ" },
+    { "uz": "Vaqt",           "ar": "وَقْت" }
+  ]
+}

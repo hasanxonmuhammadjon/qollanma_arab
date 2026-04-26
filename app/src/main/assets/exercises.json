@@ -1,0 +1,8 @@
+{
+  "categories": [
+    { "id": "tinglab",    "title": "Tinglab tushunish", "count": 45, "icon": "headphones", "color": "#1E88E5" },
+    { "id": "oqib",       "title": "O'qib tushunish",   "count": 30, "icon": "book",       "color": "#2E7D32" },
+    { "id": "grammatika", "title": "Grammatika",        "count": 25, "icon": "globe",      "color": "#F57C00" },
+    { "id": "lugat",      "title": "Lug'at",            "count": 40, "icon": "abc",        "color": "#8E24AA" }
+  ]
+}

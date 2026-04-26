@@ -1,0 +1,25 @@
+{
+  "id": 10,
+  "title": "Dorixona",
+  "arabic": "فِي الصَّيْدَلِيَّة",
+  "description": "Dori-darmon va dorixonaga oid so'zlar",
+  "theory": "Mavzu dorixona, dori-darmonlar va sog'liqqa oid asosiy iboralarni qamrab oladi.",
+  "vocab": [
+    { "uz": "Dorixona",   "ar": "صَيْدَلِيَّة" },
+    { "uz": "Farmatsevt", "ar": "صَيْدَلِيّ" },
+    { "uz": "Dori",       "ar": "دَوَاء" },
+    { "uz": "Tabletka",   "ar": "حَبَّة" },
+    { "uz": "Sirop",      "ar": "شَرَاب" },
+    { "uz": "Ukol",       "ar": "حُقْنَة" },
+    { "uz": "Retsept",    "ar": "وَصْفَة طِبِّيَّة" },
+    { "uz": "Bosh og'rig'i","ar": "صُدَاع" },
+    { "uz": "Isitma",     "ar": "حُمَّى" },
+    { "uz": "Yo'tal",     "ar": "سُعَال" },
+    { "uz": "Tumov",      "ar": "زُكَام" },
+    { "uz": "Og'riq",     "ar": "أَلَم" },
+    { "uz": "Vitamin",    "ar": "فِيتَامِين" },
+    { "uz": "Bint",       "ar": "ضِمَادَة" },
+    { "uz": "Termometr",  "ar": "مِيزَانُ الحَرَارَة" },
+    { "uz": "Sog'lom",    "ar": "صِحِّيّ" }
+  ]
+}

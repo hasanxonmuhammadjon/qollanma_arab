@@ -1,0 +1,14 @@
+{
+  "items": [
+    { "id": 1,  "text": "Abdujabborov, A. Arab tili darsligi. TTIU. 2020" },
+    { "id": 2,  "text": "Ubayd Muhammad. Al Kamil fi ta'lim al lugat al-arabiya" },
+    { "id": 3,  "text": "As-Said Muhammad Badaviy. Al-kitob al-asasiy" },
+    { "id": 4,  "text": "Sobir al Mushrifiy. At Takallum. Silsila mutakamila" },
+    { "id": 5,  "text": "Fuad Ni'ma. Mulaxxas qavaid al lugatil al arabiya" },
+    { "id": 6,  "text": "Arabic lessons in Expression, Level 1–4" },
+    { "id": 7,  "text": "Abdur-Rahmon al ash-Shayx. Al-arabiya bayna yadayk" },
+    { "id": 8,  "text": "An-naim. Arabcha-o'zbekcha lug'at" },
+    { "id": 9,  "text": "Al-qomus. Arabcha-o'zbekcha lug'at" },
+    { "id": 10, "text": "Islom entsiklopediyasi" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": 3,
+  "title": "Mening uyim",
+  "arabic": "بَيْتِي",
+  "description": "Uy, xonalar va jihozlar",
+  "theory": "Mavzu uy, xonalar nomi va uy-ro'zg'or jihozlariga oid lug'atni o'z ichiga oladi.",
+  "vocab": [
+    { "uz": "Uy",          "ar": "بَيْت" },
+    { "uz": "Xona",        "ar": "غُرْفَة" },
+    { "uz": "Yotoqxona",   "ar": "غُرْفَةُ النَّوْم" },
+    { "uz": "Mehmonxona",  "ar": "غُرْفَةُ الضُّيُوف" },
+    { "uz": "Oshxona",     "ar": "مَطْبَخ" },
+    { "uz": "Hammom",      "ar": "حَمَّام" },
+    { "uz": "Hojatxona",   "ar": "مِرْحَاض" },
+    { "uz": "Karavot",     "ar": "سَرِير" },
+    { "uz": "Stol",        "ar": "طَاوِلَة" },
+    { "uz": "Stul",        "ar": "كُرْسِي" },
+    { "uz": "Gilam",       "ar": "سَجَّادَة" },
+    { "uz": "Pardalar",    "ar": "سَتَائِر" },
+    { "uz": "Televizor",   "ar": "تِلِفِزْيُون" },
+    { "uz": "Muzlatkich",  "ar": "ثَلَّاجَة" },
+    { "uz": "Soat",        "ar": "سَاعَة" },
+    { "uz": "Chiroq",      "ar": "مِصْبَاح" }
+  ]
+}

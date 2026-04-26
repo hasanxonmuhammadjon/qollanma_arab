@@ -1,0 +1,29 @@
+{
+  "id": 5,
+  "title": "Taomlar",
+  "arabic": "الأَطْعِمَة",
+  "description": "Ovqat, ichimliklar va restoran so'zlari",
+  "theory": "Mavzu taomlar, ichimliklar va restoranda kerak bo'ladigan asosiy iboralarni qamrab oladi.",
+  "vocab": [
+    { "uz": "Restoran",        "ar": "مَطْعَم" },
+    { "uz": "Ofitsiant",       "ar": "نَادِل" },
+    { "uz": "Nonushta",        "ar": "فَطُور" },
+    { "uz": "Tushlik",         "ar": "غَدَاء" },
+    { "uz": "Kechki ovqat",    "ar": "عَشَاء" },
+    { "uz": "Non",             "ar": "خُبْز" },
+    { "uz": "Sho'rva",         "ar": "شُورْبَة" },
+    { "uz": "Go'sht",          "ar": "لَحْم" },
+    { "uz": "Tovuq",           "ar": "دَجَاج" },
+    { "uz": "Baliq",           "ar": "سَمَك" },
+    { "uz": "Guruch",          "ar": "أَرُزّ" },
+    { "uz": "Qovurilgan kartoshka","ar": "بَطَاطِس مَقْلِيَّة" },
+    { "uz": "Salat",           "ar": "سَلَطَة" },
+    { "uz": "Ichimliklar",     "ar": "المَشْرُوبَات" },
+    { "uz": "Suv",             "ar": "مَاء" },
+    { "uz": "Choy",            "ar": "شَاي" },
+    { "uz": "Qahva",           "ar": "قَهْوَة" },
+    { "uz": "Sut",             "ar": "حَلِيب" },
+    { "uz": "Grafin, shisha",  "ar": "زُجَاجَة" },
+    { "uz": "Shirinliklar",    "ar": "حَلْوِيَّات" }
+  ]
+}

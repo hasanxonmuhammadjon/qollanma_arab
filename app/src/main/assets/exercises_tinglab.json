@@ -1,0 +1,9 @@
+{
+  "category": "tinglab",
+  "title": "Tinglab tushunish",
+  "exercises": [
+    { "id": 1, "type": "multiple_choice", "question": "Audioda qaysi so'z eshitildi?", "answer": "كِتَاب", "options": ["كِتَاب", "قَلَم", "بَاب", "كُرْسِي"], "audio": "audio/lesson_1.mp3" },
+    { "id": 2, "type": "multiple_choice", "question": "Audioda nechta talaba bor edi?", "answer": "5", "options": ["3", "4", "5", "6"], "audio": "audio/lesson_2.mp3" },
+    { "id": 3, "type": "translate", "question": "Audioda eshitilgan iborani tarjima qiling: السَّلَامُ عَلَيْكُم", "answer": "Assalomu alaykum", "audio": "audio/lesson_1.mp3" }
+  ]
+}

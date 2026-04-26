@@ -1,0 +1,25 @@
+{
+  "id": 1,
+  "title": "Tanishuv",
+  "arabic": "التَّعَارُف",
+  "description": "Salomlashish va o'zaro tanishuvga oid so'zlar",
+  "theory": "Mazkur mavzuda arab tilida salomlashish, o'z ismini aytish va boshqalar bilan tanishish uchun zarur bo'lgan asosiy iboralar va so'zlar berilgan.",
+  "vocab": [
+    { "uz": "Assalomu alaykum",    "ar": "السَّلَامُ عَلَيْكُم" },
+    { "uz": "Va alaykum assalom",  "ar": "وَعَلَيْكُمُ السَّلَام" },
+    { "uz": "Xush kelibsiz",       "ar": "أَهْلًا وَسَهْلًا" },
+    { "uz": "Yaxshimisiz?",        "ar": "كَيْفَ حَالُكَ؟" },
+    { "uz": "Yaxshi, shukur",      "ar": "بِخَيْرٍ، الحَمْدُ لِلَّه" },
+    { "uz": "Mening ismim ...",    "ar": "اِسْمِي ..." },
+    { "uz": "Sening isming nima?", "ar": "مَا اسْمُكَ؟" },
+    { "uz": "Tanishganimdan xursandman", "ar": "تَشَرَّفْتُ بِمَعْرِفَتِك" },
+    { "uz": "Men talabaman",       "ar": "أَنَا طَالِب" },
+    { "uz": "Men o'qituvchiman",   "ar": "أَنَا مُدَرِّس" },
+    { "uz": "Qayerdansiz?",        "ar": "مِنْ أَيْنَ أَنْتَ؟" },
+    { "uz": "Men O'zbekistondanman","ar": "أَنَا مِنْ أُوزْبَكِسْتَان" },
+    { "uz": "Xayr",                "ar": "مَعَ السَّلَامَة" },
+    { "uz": "Ko'rishguncha",       "ar": "إِلَى اللِّقَاء" },
+    { "uz": "Rahmat",              "ar": "شُكْرًا" },
+    { "uz": "Arzimaydi",           "ar": "عَفْوًا" }
+  ]
+}
